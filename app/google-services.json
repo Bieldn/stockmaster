@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "498664836524",
+    "project_id": "stockmasterdb-91baa",
+    "storage_bucket": "stockmasterdb-91baa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498664836524:android:9a16aa23108521f45c7e09",
+        "android_client_info": {
+          "package_name": "com.example.stockmaster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9-M4c9YI2zwCZMTG1q3suG7cyFzayTMQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
